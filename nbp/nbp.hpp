@@ -1,3 +1,12 @@
+/*
+**  File: nbp.hpp/nbp/nbp.hpp
+**
+**  Creator: Aleksander Sapieha (sourceguy68@gmail.com)
+**
+**  Contributors:
+**  Aleksander Sapieha (sourceguy68@gmail.com)
+*/
+
 #pragma once
 
 #include <iostream>

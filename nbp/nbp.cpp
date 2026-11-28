@@ -1,3 +1,12 @@
+/*
+**  File: nbp.hpp/nbp/nbp.cpp
+**
+**  Creator: Aleksander Sapieha (sourceguy68@gmail.com)
+**
+**  Contributors:
+**  Aleksander Sapieha (sourceguy68@gmail.com)
+*/
+
 #include <cpr/cpr.h>
 #include <nlohmann/json.hpp>
 #include <iostream>
