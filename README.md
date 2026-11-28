@@ -31,7 +31,7 @@ This API Allows you to fetch prices of gold and currencies in PLN
 
     Clone this repository.
 
-    Compile your code including api.cpp linking with cpr.
+    Compile your code including nbp/nbp.cpp linking with cpr.
 
 ### Usage
 
